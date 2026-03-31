@@ -289,3 +289,36 @@ an(2,3,4,4,5,6,7,3,2,4,5,6,4,4,3,34)
 2
 3,4,4,5,6,7,3,2,4,5,6,4,4,3,34
 */
+
+// Higher Order Function ( HOF )
+
+/*
+Point 1 : Takes another func as an arguiment 
+point 2 : function returns another Function
+*/
+/*
+a child function can access variable of father and grandfather function
+*/
+
+
+// const test=(arr,cb)=>{
+//     for (let i=0;i<arr.length;i++){
+//         cb(i,arr[i],arr)
+//     }
+// }
+// const array=[1,2,3,4,5,6,7]
+// test(array,(x,y,z)=>{
+//     console.log(`${x}th element of array [${z}] is ${y}`)
+// })
+
+// arr = ["Aarav", "Vivaan", "Aditya", "Krishna", "Ishaan", "Rohan", "Arjun"]
+// arr.forEach((name1)=>{
+//     console.log(name1)
+// })
+
+// arr = ["Aarav", "Vivaan", "Aditya", "Krishna", "Ishaan", "Rohan", "Arjun"]
+// arr.map((x) =>{return 0})
+// const printI=(item)=>{
+//     console.log(item);
+// }
+// arr.forEach(printI)
