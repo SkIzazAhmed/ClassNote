@@ -322,3 +322,52 @@ a child function can access variable of father and grandfather function
 //     console.log(item);
 // }
 // arr.forEach(printI)
+
+/*
+function Name(){
+return new Promise((fullfilled,rejected)=>{
+    let variablename=something
+    if(checkcond){
+    fullfilled("something")
+    }
+    else{
+        rejected("otherthing")
+        }
+    })
+}
+*/
+// let accept=console.log
+// let reject=console.log
+// const crush=()=>{
+    
+//     return new Promise((accept,reject)=>{
+//         let answer="No"
+//         if(answer=="No"){
+//             reject("Selfharm")
+
+//         }
+//         else{
+//             accept("Yeeee")
+//         }
+//     })
+// }
+
+// const checker=(n)=>{
+//     return new Promise((resolve)=>{
+//         if(n%2==0){
+//             resolve("Even Number is found")
+//         }
+//         else{
+//             resolve("Odd Number is found")
+//         }
+//     })
+// }
+// checker(5).then((v)=>{
+//     v
+// })
+// checker(5).catch((v)=>{
+//     v
+// })
+fetch('https://jsonplaceholder.typicode.com/todos')
+      .then(response => response.json())
+      .then(json => console.log(json))
